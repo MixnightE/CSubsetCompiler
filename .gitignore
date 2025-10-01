@@ -1,0 +1,55 @@
+# macOS
+.DS_Store
+
+# 編譯器設計常見忽略項
+*.o
+*.out
+*.exe
+*.obj
+*.log
+*.tmp
+*.swp
+*.swo
+*.class
+*.pyc
+*.pyo
+*.so
+
+# 編譯產生的資料夾
+/build/
+/bin/
+/dist/
+/debug/
+/release/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# 其他
+*.bak
+*.~*
+
+# Node.js
+node_modules/
+
+# Python
+__pycache__/
+
+# zip files
+*.zip
+# tar files
+*.tar
+# gzip files
+*.gz
+# bzip2 files
+*.bz2
+# archives
+*.tar.gz
+# archives
+*.tar.bz2
+# archives
+*.tar.xz
+# archives
+*.tar.lz
